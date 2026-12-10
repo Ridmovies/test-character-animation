@@ -2,6 +2,13 @@
 
 Тестовый стенд на чистом HTML5 Canvas и JavaScript для быстрой проверки пиксельной анимации (спрайт-листов) перед переносом персонажей в основную игру.
 
+### 🚀 [Открыть живое демо приложения (GitHub Pages)](https://ridmovies.github.io/test-character-animation/)
+
+> Прямая ссылка для копирования:
+> ```text
+> https://ridmovies.github.io/test-character-animation/
+> ```
+
 ---
 
 ## 1. Поддерживаемые форматы файлов
