@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Test Character Animation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Test Character Animation</h1>
+    
+    <!-- Игровой экран -->
+    <canvas id="gameCanvas" width="600" height="400"></canvas>
+    
+    <!-- Панель управления для тестов -->
+    <div class="controls">
+      <!-- Поле для ручного указания количества кадров (0 = авто для квадратов) -->
+      <label class="select-control" title="0 = квадратные кадры (авто), или укажите точное число кадров в полоске">
+        Кадров (0=авто):
+        <input type="number" id="frameCountInput" min="0" max="50" value="0" style="width: 55px; padding: 6px; background: #16213e; color: white; border: 1px solid #a8dadc; border-radius: 4px; font-weight: bold;">
+      </label>
+
+      <!-- Кнопка загрузки картинки прямо с компьютера -->
+      <label class="file-upload-btn">
+        📂 Выбрать PNG с диска
+        <input type="file" id="fileInput" accept="image/png, image/webp" multiple hidden>
+      </label>
+
+      <!-- Список загруженных героев -->
+      <label class="select-control">
+        Активный:
+        <select id="characterSelect"></select>
+      </label>
+
+      <button id="btnIdle">Покой (Idle)</button>
+      <button id="btnRun">Бег (Run)</button>
+      <button id="btnFlip">Развернуть</button>
+      
+      <label class="speed-control">
+        Задержка (мс):
+        <input type="range" id="speedRange" min="30" max="400" value="150">
+        <span id="speedValue">150</span>
+      </label>
+    </div>
+  </div>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>

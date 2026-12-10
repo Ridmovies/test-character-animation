@@ -1,0 +1,13 @@
+# Настройки редактора VS Code
+.vscode/
+
+# Системные файлы Windows и macOS
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Черновики и временные файлы (не попадут на GitHub)
+*.tmp
+*.bak
+*_draft.png
+*_temp.png
